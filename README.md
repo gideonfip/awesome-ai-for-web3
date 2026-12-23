@@ -135,6 +135,7 @@ Model Context Protocol (MCP) servers that expose Web3 data and actions to AI ass
 - [GoldRush MCP](https://goldrush.dev/) - 100+ chain on-chain data via MCP.
 - [Jupiter CLI](https://github.com/jup-ag/cli) - LLM-friendly, non-interactive CLI for Jupiter on Solana; covers spot swaps, perpetuals, lending, and prediction markets with JSON output mode for agent pipelines.
 - [Kraken CLI](https://github.com/krakenfx/kraken-cli) - Agent-first CLI and built-in MCP server for Kraken; 134 commands covering spot, futures, staking, and xStocks trading with JSON output and paper trading support.
+- [Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/) - Hosted keyless MCP server delivering live crypto news ranked by market impact.
 - [Moralis MCP](https://moralis.io/) - 100+ endpoints across multiple chains via MCP.
 - [The Graph MCP](https://github.com/kukapay/thegraph-mcp) - Indexed blockchain data via MCP.
 - [Squid MCP](https://docs.squidrouter.com/api-and-sdk-integration/mcp) - MCP server connecting AI assistants to Squid Router for cross-chain token swaps across EVM chains; handles route quoting, execution, and transaction monitoring conversationally.
