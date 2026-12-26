@@ -139,6 +139,8 @@ Model Context Protocol (MCP) servers that expose Web3 data and actions to AI ass
 - [The Graph MCP](https://github.com/kukapay/thegraph-mcp) - Indexed blockchain data via MCP.
 - [Squid MCP](https://docs.squidrouter.com/api-and-sdk-integration/mcp) - MCP server connecting AI assistants to Squid Router for cross-chain token swaps across EVM chains; handles route quoting, execution, and transaction monitoring conversationally.
 - [Subgraph MCP Skills](https://github.com/PaulieB14/subgraph-mcp-skills) - Access to 15,000+ subgraphs via MCP.
+- [SwapRail](https://github.com/idioma/swaprail) - Non-custodial best-price EVM token swap routing and unsigned calldata across 10 chains via MCP.
+- [SwapRail](https://github.com/idioma/swaprail) - Non-custodial best-price EVM token swap routing and unsigned calldata across 10 chains via MCP.
 - [Thirdweb MCP](https://github.com/thirdweb-dev/ai) - 2,000+ blockchain read/write operations via MCP.
 
 ---
